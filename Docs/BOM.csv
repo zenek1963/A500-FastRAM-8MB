@@ -1,0 +1,16 @@
+Reference,Quantity,Value / Part,Package / notes
+U1,1,XC9572XL-10VQ64C,VQFP64 0.50 mm
+U2,2,32-way precision female turned-pin stack-through strip,2.54 mm pitch / round tails / DIP row spacing 22.86 mm / choose barrel for 1.40 mm finished holes and verify seated height
+U3,1,K4E641612D,3.3 V 4M x 16 asynchronous EDO DRAM TSOP-II 50 pins 0.80 mm / 4K row refresh / check suffix and speed against data sheet
+U4,1,74LVC2G17GV-Q100,SOT457 TSOP6 0.95 mm / select GV e.g. 74LVC2G17GV-Q100H
+U5,1,AP2210N-3.3TRG1,SOT23-3 / check pin 1 GND 2 OUT 3 IN
+"U6,U7",2,SN74LVC245APWR,TSSOP20 0.65 mm
+"FB1,FB2",2,MI1206K601R-10,1206 ferrite bead
+R1,1,10 kOhm,0603
+"C1,C4-C13",11,100 nF,0603 MLCC
+C2,1,4.7 uF,1206 MLCC X7R or X5R
+C3,1,10 uF,1206 MLCC X7R or X5R
+J3.2-J3.3,1,1x2 right-angle pin header 2.54 mm,Short end orientation / low profile / confirm selected part against case
+J3.2-J3.3,1,Removable 2.54 mm shunt,Optional RAM OFF / isolated chain only
+J2,0,JTAG 1x6 2.54 mm,Unpopulated / use temporary header or pogo jig
+"J1,J4,J5",0,Solder jumpers,J1 default 1-2 factory copper / J4 J5 open with U4 fitted
