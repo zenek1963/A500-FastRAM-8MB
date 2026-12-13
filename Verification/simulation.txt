@@ -1,0 +1,2 @@
+PASS: Autoconfig, 8 MiB endpoints, byte strobes, IDE address isolation, disable feedback and bus release.
+Verification/autoconfig_tb.v:69: $finish called at 14350000 (1ps)
