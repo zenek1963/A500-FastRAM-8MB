@@ -1,4 +1,15 @@
-# A500 FastRAM 8 MB • ALFA 1.0 E01
+# A500 FastRAM 8 MB · RetroZen
+
+| Wersja / Version | Płytka / Board | Pobierz / Download |
+| --- | --- | --- |
+| **[ALFA 1.0 E02](E02/README.md)** | Nowa PCB RetroZen dla IDE40 i PiStorma B/X, zgodna pinowo z oryginalnym wsadem LIV2 / New RetroZen stack PCB for IDE40 and PiStorm B/X, pin-compatible with original LIV2 firmware | [Pełny projekt / Full project](E02/RetroZen_FastRAM_8MB_E02_MASTER.zip) · [Pliki produkcyjne / Fabrication](E02/Fabrication/) · [3D](E02/Docs/3D/) |
+| **[ALFA 1.0 E01](#a500-fastram-8-mb--alfa-10-e01)** | Wcześniejsza adaptacja płytki GottaGoFastRAM B1 / Earlier adaptation of the GottaGoFastRAM B1 PCB | [Projekt E01 / E01 project](A500_FastRAM_8MB_E01_MASTER.zip) |
+
+**Obie wersje mają status prototypu do testów. / Both versions are prototypes for testing.**
+
+[![RetroZen E02](E02/Docs/3D/RetroZen_E02_top.png)](E02/README.md)
+
+## A500 FastRAM 8 MB • ALFA 1.0 E01
 
 **Prototyp do testów / Prototype for testing** · Amiga 500 · DIP64 · AutoConfig · XC9572XL
 
