@@ -37,8 +37,8 @@ Verification covers all 52 CPLD pin constraints, 224 core circuit pins against B
 
 | FastRAM + IDE40 E02 | PiStorm X A500 + FastRAM + IDE40 |
 | --- | --- |
-| [![RAM and IDE](Docs/3D/RetroZen_E02_IDE40.png)](Docs/3D/RetroZen_E02_IDE40.png) | [![PiStorm stack](Docs/3D/RetroZen_E02_PiStormX_IDE40.png)](Docs/3D/RetroZen_E02_PiStormX_IDE40.png) |
+| [![RAM and IDE](Docs/3D/RetroZen_E02_IDE40.png)](Docs/3D/RetroZen_E02_IDE40.png) | [![PiStorm X A500 z żeńskim gniazdem GPIO J2 na górze / top-entry female GPIO socket](Docs/3D/RetroZen_E02_PiStormX_IDE40_GPIO_SOCKET_TOP.png)](Docs/3D/RetroZen_E02_PiStormX_IDE40_GPIO_SOCKET_TOP.png) |
 
-PiStorm X ma złącze GPIO J2 (2 × 20) na górnej stronie płytki. Widok pokazuje kanapkę bez Raspberry Pi, z przykładową wysokością gniazd. / The PiStorm X GPIO header J2 (2 × 20) sits on top of its PCB. The stack is shown without a Raspberry Pi, with illustrative socket heights.
+Na górze PiStorma X zamontowane jest **żeńskie gniazdo GPIO J2, 2 × 20, raster 2,54 mm**. Piny Raspberry Pi wchodzą w gniazdo od góry. W modelu przyjęto korpus o wysokości 8,5 mm. / PiStorm X carries a **top-entry female GPIO socket J2, 2 × 20, 2.54 mm pitch**. The Raspberry Pi header plugs into it from above. The model uses an illustrative 8.5 mm socket body.
 
 Projekt PCB RetroZen opracowany przy współpracy z AI. / RetroZen PCB developed with AI assistance. [Autorzy, pochodzenie i licencje / Credits, provenance and licences](Licenses/README.md)
