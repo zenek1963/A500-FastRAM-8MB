@@ -1,0 +1,2 @@
+PASS: Autoconfig, 8 MiB endpoints, byte strobes, IDE address isolation, local OFF, external CFGIN and bus release.
+Verification/autoconfig_E02_tb.v:71: $finish called at 15190000 (1ps)

@@ -1,0 +1,23 @@
+{
+  "CPU_socket_numbered_matches": 64,
+  "pcb_dimensions_mm": [
+    36.4,
+    85.5
+  ],
+  "min_RAM_PCB_to_IDE40_plastic_XY_mm": 7.83,
+  "lower_connector_projected_envelope_clearance_mm": {
+    "J2": 3.13,
+    "J3": 2.18,
+    "J4": 0.78,
+    "J5": 1.096
+  },
+  "JP1_header_to_upper_PiStorm_XY_mm": {
+    "B": 0.807,
+    "X": 0.685
+  },
+  "JP1_shunt_beyond_short_RAM_edge_mm": 6.075,
+  "JP1_shunt_beyond_upper_PiStorm_short_edge_mm": {
+    "B": 7.97,
+    "X": 7.97
+  }
+}

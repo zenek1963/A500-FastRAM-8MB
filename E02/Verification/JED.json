@@ -1,0 +1,9 @@
+{
+  "upstream_commit": "39123aa8ed98395a58ded500990567033de5f7f3",
+  "device": "XC9572XL-10-VQ64",
+  "sha256": "c6307e3076cd8da65e6880283d939b209e638cdd75a1a16c768f7f5510298efd",
+  "fuses": 46656,
+  "checksum": "6B05",
+  "UCF_ports_checked": 52,
+  "base_CPLD_CPU_DRAM_buffer_pins_compared": 224
+}
