@@ -39,6 +39,6 @@ Verification covers all 52 CPLD pin constraints, 224 core circuit pins against B
 | --- | --- |
 | [![RAM and IDE](Docs/3D/RetroZen_E02_IDE40.png)](Docs/3D/RetroZen_E02_IDE40.png) | [![PiStorm stack](Docs/3D/RetroZen_E02_PiStormX_IDE40.png)](Docs/3D/RetroZen_E02_PiStormX_IDE40.png) |
 
-Złożenia pokazują przykładową wysokość gniazd. PiStorm X widoczny jest bez Raspberry Pi. / Socket heights in the assembly views are illustrative. PiStorm X is shown without a Raspberry Pi.
+PiStorm X ma złącze GPIO J2 (2 × 20) na górnej stronie płytki. Widok pokazuje kanapkę bez Raspberry Pi, z przykładową wysokością gniazd. / The PiStorm X GPIO header J2 (2 × 20) sits on top of its PCB. The stack is shown without a Raspberry Pi, with illustrative socket heights.
 
 Projekt PCB RetroZen opracowany przy współpracy z AI. / RetroZen PCB developed with AI assistance. [Autorzy, pochodzenie i licencje / Credits, provenance and licences](Licenses/README.md)
