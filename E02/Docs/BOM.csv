@@ -1,0 +1,16 @@
+Ref,Qty,Component,Package,Remarks
+J1,1 set,64 low-profile turned pass-through contacts,"DIP64 2x32, 2.54 mm pitch, 22.86 mm span",Match actual motherboard/socket and individual barrel to 1.40 mm hole
+JP1,1,Right-angle 1x3 2.54 mm + shorting shunt,"Horizontal, pins towards short edge",Fit on top. Verify housing and shunt envelope against 1:1 sheet
+J2,1,JTAG 1x6 2.54 mm,PTH,Pogo contact pads / normally unpopulated
+J3,1,AutoConfig chain 1x3 2.54 mm,PTH,DNP unless using an external AutoConfig chain
+U1,1,XC9572XL-10VQ64C,"TQFP64 10x10 mm, 0.50 mm",Use the 64-pin VQ package
+U2,1,Samsung K4E641612D-T,"50-pin TSOP-II 10.16x20.95 mm, 0.80 mm pitch","3.3 V asynchronous 4 M x 16 EDO DRAM, 4096 refresh rows"
+U3 U4,2,TI SN74LVC245APWR,"TSSOP20 4.4 mm, 0.65 mm",3.3 V with 5 V tolerant inputs
+U5,1,Nexperia 74LVC2G17GV,"SOT457 / TSOP6, 0.95 mm pitch","GV package, verify exact suffix"
+U6,1,AMS1117-3.3,SOT-223 tab output pin 2,Fixed +3.3 V
+FB1,1,"600 ohm @100 MHz, rated >= 0.5 A",1206,"Choose low DCR, for example MI1206K601R-10"
+R1,1,10 kohm,0603,External CFGIN pull-down
+R2,1,100 kohm,0603,Local CFGIN pull-down
+C1-C11,11,100 nF X7R >=10 V,0603,Local bypass
+C12,1,10 uF 16 V X7R,0805,V5F input
+C13,1,22 uF 10 V tantalum,3528-21 case B,"Polarized output capacitor, use AMS1117-compatible ESR"
